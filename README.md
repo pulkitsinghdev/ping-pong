@@ -1,7 +1,7 @@
 # 🟩⬛ PING PONG 🟩⬛
 - An attempt to maximize the experience of one of the first video games with a cool green neon arcade like theme!<br>
 ![preview](https://github.com/user-attachments/assets/e7408ae3-151c-48ea-96eb-06b85b5c4384) <br>
-- <a href="https://itspulkitsingh.github.io/ping-pong/" target="_blank" style="colour: red;">CLICK HERE TO CHECK OUT THE GAME</a>
+- <a href="https://pulkitsinghdev.github.io/ping-pong/" target="_blank" style="colour: red;">CLICK HERE TO CHECK OUT THE GAME</a>
 
 ### 🚀 Features
 - check it in the game through "HELP?" button
@@ -26,4 +26,4 @@ This project is open-source and free to use under the MIT License
 - By [NCS](https://ncs.io)
 - CREDITS [here](https://github.com/itspulkitsingh/ping-pong/blob/main/credits.txt)
 
-###  Made with ❤️ By [Pulkit singh](https://github.com/itspulkitsingh)
+###  Made with ❤️ By [Pulkit singh](https://github.com/pulkitsinghdev)
