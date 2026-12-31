@@ -24,6 +24,6 @@ This project is open-source and free to use under the MIT License
 
 ### 🎵 Music
 - By [NCS](https://ncs.io)
-- CREDITS [here](https://github.com/itspulkitsingh/ping-pong/blob/main/credits.txt)
+- CREDITS [here](https://github.com/pulkitsinghdev/ping-pong/blob/main/credits.txt)
 
 ###  Made with ❤️ By [Pulkit singh](https://github.com/pulkitsinghdev)
